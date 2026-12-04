@@ -1301,3 +1301,12 @@ html .card-link :has(a.stretched-link) { position: static; }
   outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
+
+/* TM-MARKS-1: small raised trademark symbol after a brand name. */
+.tm-mark {
+  font-size: 0.5em;
+  line-height: 0;
+  vertical-align: super;
+  letter-spacing: 0;
+  margin-left: 0.08em;
+}
