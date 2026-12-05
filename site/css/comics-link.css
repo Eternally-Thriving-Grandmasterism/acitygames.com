@@ -16,4 +16,4 @@
 .comics-link .comics-link-text { display: block; font: 700 1.1rem/1.4 Georgia, 'Times New Roman', serif; letter-spacing: 0.02em; color: #f0d36a; overflow-wrap: anywhere; }
 .comics-link:hover .comics-link-text { text-decoration: underline; text-underline-offset: 3px; }
 .comics-link:hover .comics-link-inner { background: linear-gradient(160deg, #453a92 0%, #382e80 48%, #2f2570 100%); }
-.comics-link:focus-visible { outline: 3px solid #f5c84a; outline-offset: 4px; }
+.comics-link:focus-visible { outline: 3px solid var(--focus, #f5c84a); outline-offset: 4px; }
