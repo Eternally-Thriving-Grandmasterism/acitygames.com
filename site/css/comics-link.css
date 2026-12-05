@@ -1,0 +1,18 @@
+/* COMICS-LINK-1: text-only cross-link card to the comics page on rathor.ai (no image).
+   House brand: metallic gold frame, deep royal purple panel and outline. The panel is the same in
+   light and dark mode, so its text contrast never changes. The whole card is one link. */
+.comics-link {
+  display: block;
+  box-sizing: border-box;
+  max-width: 40rem;
+  margin: 1.5rem 0;
+  color: #f2edff;
+  text-decoration: none;
+  border-radius: 1rem;
+}
+.comics-link *, .comics-link *::before, .comics-link *::after { box-sizing: border-box; }
+.comics-link-frame { display: block; padding: 4px; background: linear-gradient(135deg, #7a5a14 0%, #c9a227 16%, #f0d36a 34%, #fffbe8 50%, #f5c84a 66%, #c9a227 84%, #6e5012 100%); border: 2px solid #1e1446; border-radius: 1rem; box-shadow: 0 0 0 1px rgba(240, 211, 106, 0.38), 0 10px 24px -12px rgba(0, 0, 0, 0.6); }
+.comics-link-inner { display: block; padding: 1rem 1.25rem; background: linear-gradient(160deg, #3b3080 0%, #30276e 48%, #281f60 100%); border: 2px solid #1e1446; border-radius: 0.75rem; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 rgba(0, 0, 0, 0.45); }
+.comics-link .comics-link-text { display: block; font: 700 1.1rem/1.4 Georgia, 'Times New Roman', serif; letter-spacing: 0.02em; color: #f0d36a; overflow-wrap: anywhere; }
+.comics-link:hover .comics-link-text { text-decoration: underline; text-underline-offset: 3px; }
+.comics-link:focus-visible { outline: 3px solid var(--focus, #f5c84a); outline-offset: 4px; }
