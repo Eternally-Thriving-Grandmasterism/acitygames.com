@@ -1,6 +1,6 @@
 # Autonomicity Games Inc.
 
-> Practice the choice while it is still a choice. This studio is for global diplomacy and a realistic abundance. Autonomicity Games Inc. was founded in Canada on March 17, 2016, and is stewarded by its founder, Sherif Botros. The name has been a play on AGI since 2016. Since 2003 he has followed TOLC (True Original Lord Creator), his north star. acitygames.com is the company site. powrush.com is the game site. rathor.ai is the AGI system site. Powrush-MMO is a universe of many worlds and peoples, in development. Online play is planned, with no date. The company site is https://acitygames.com.
+> Practice the choice while it is still a choice. This studio is for global diplomacy and a realistic abundance. Autonomicity Games Inc. was founded in Canada on March 17, 2016, and is stewarded by its founder, Sherif Botros. The name has been a play on AGI since 2016. Since 2003 he has followed TOLC (True Original Lord Creator), his north star. acitygames.com is the company site. powrush.com is the game site. rathor.ai is the AI system site. Powrush-MMO is a universe of many worlds and peoples, in development. Online play is planned, with no date. The company site is https://acitygames.com.
 
 ## Pages
 
@@ -16,8 +16,8 @@
 - The studio exists to practice global diplomacy and a realistic abundance. The north star is TOLC (True Original Lord Creator).
 - Sherif Botros is the founder and current steward of Autonomicity Games Inc. Since 2003 he has followed that star on his own.
 - Autonomicity Games Inc. was founded in Canada on March 17, 2016. The name has been a play on AGI since 2016.
-- acitygames.com is the company site. powrush.com is the game site. rathor.ai is the AGI system site.
-- That work led to the Powrush universe, in development since 2016. Building Powrush led to Ra-Thor, the AGI system behind rathor.ai. Ra-Thor now helps build Powrush-MMO. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif Botros. AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. Ra-Thor™ and RATHOR.AI™ are trademarks of Autonomicity Games Inc.
+- acitygames.com is the company site. powrush.com is the game site. rathor.ai is the AI system site.
+- That work led to the Powrush universe, in development since 2016. Building Powrush led to Rathor.ai, the AI system behind rathor.ai. Ra-Thor now helps build Powrush-MMO. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif Botros. AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. Ra-Thor™ and RATHOR.AI™ are trademarks of Autonomicity Games Inc.
 - Since November 18, 2025, Sherif Botros has run the company solo and fully AI-assisted.
 
 ## Powrush-MMO
@@ -57,7 +57,7 @@ The site shows concept art and trailer art only. The paintings are the Powrush u
 ## Rathor.ai
 
 - Ra-Thor may read the hour you played. It does not play that hour for you.
-- rathor.ai is the AGI system site, separate on purpose, and the public face of Ra-Thor: https://rathor.ai
+- rathor.ai is the AI system site, separate on purpose, and the public face of Ra-Thor: https://rathor.ai
 - Building the Powrush universe led to Ra-Thor, and Ra-Thor now helps build Powrush-MMO. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif Botros. AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. Ra-Thor™ and RATHOR.AI™ are trademarks of Autonomicity Games Inc.
 - Rathor.ai is built to get effective and efficient work out of AI models. It runs under hard-coded ethics, catches errors instead of hiding them, and generates new ideas by recycling ideas. A human overrides every output.
 - Not certified.
