@@ -1,0 +1,14 @@
+/* CANON-V34-SHOWCASE-1: Rathor.ai guardian (Canon v3.4, Master A10) on rathor.html.
+   House brand: metallic gold frame, deep royal purple panel and outline. Same panel in light and
+   dark mode, so text contrast never changes. The art is resized only, never redrawn or cropped. */
+.canon-showcase {
+  box-sizing: border-box;
+  max-width: 22rem;
+  margin: 1.5rem 0;
+  color: #f2edff;
+}
+.canon-showcase *, .canon-showcase *::before, .canon-showcase *::after { box-sizing: border-box; }
+.canon-showcase-frame { display: block; padding: 4px; background: linear-gradient(135deg, #7a5a14 0%, #c9a227 16%, #f0d36a 34%, #fffbe8 50%, #f5c84a 66%, #c9a227 84%, #6e5012 100%); border: 2px solid #1e1446; border-radius: 1rem; box-shadow: 0 0 0 1px rgba(240, 211, 106, 0.38), 0 10px 24px -12px rgba(0, 0, 0, 0.6); }
+.canon-showcase-inner { display: block; padding: 0.75rem; background: linear-gradient(160deg, #3b3080 0%, #30276e 48%, #281f60 100%); border: 2px solid #1e1446; border-radius: 0.75rem; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 rgba(0, 0, 0, 0.45); }
+.canon-showcase img { display: block; width: 100%; height: auto; border: 2px solid #c9a227; border-radius: 0.35rem; background: #050403; }
+.canon-showcase figcaption { margin: 0.7rem 0.1rem 0.1rem; font: 700 1rem/1.4 Georgia, 'Times New Roman', serif; letter-spacing: 0.02em; color: #f0d36a; overflow-wrap: anywhere; }
