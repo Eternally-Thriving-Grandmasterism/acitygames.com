@@ -7,64 +7,64 @@
 }
 
 :root {
-  --logo-outline: #FD8831;
-  --logo-body: #FDB55C;
-  --logo-highlight: #FED39D;
-  --accent: #e65f00;
-  --accent-2: #fcb55b;
-  --accent-ink: #1a1a1a;
+  --logo-outline: #f5c84a;
+  --logo-body: #f0d36a;
+  --logo-highlight: #f7e08f;
+  --accent: #c9a227;
+  --accent-2: #efc03a;
+  --accent-ink: #0d0b16;
   --max: 70rem;
   --mark: clamp(96px, 14vw, 200px);
   --radius: 0.6rem;
   --bar-h: 8px;
-  --hero-ink: #f7f3ee;
-  --hero-soft: #efebe7;
+  --hero-ink: #f6f4fb;
+  --hero-soft: #eeeaf6;
   --hero-kicker: var(--logo-outline);
   --hero-chip: rgba(14, 12, 10, 0.84);
   color-scheme: dark;
-  --bg: #131211;
-  --bg-elev: #1d1c1a;
-  --line: rgba(253, 181, 92, 0.16);
-  --text: #d8d3cd;
-  --muted: #b3ada6;
-  --soft: #b3ada6;
-  --caption: #b3ada6;
+  --bg: #100e20;
+  --bg-elev: #19162f;
+  --line: rgba(240, 211, 106, 0.16);
+  --text: #dedaea;
+  --muted: #b8b4cc;
+  --soft: #b8b4cc;
+  --caption: #b8b4cc;
   --link: var(--logo-highlight);
-  --link-hover: #fff6e4;
+  --link-hover: #fffbe8;
   --focus: var(--logo-highlight);
-  --nav: #dcd6cf;
-  --nav-current: rgba(253, 136, 49, 0.13);
+  --nav: #e2deee;
+  --nav-current: rgba(240, 211, 106, 0.13);
   --nav-current-ink: var(--logo-highlight);
   --kicker: var(--logo-outline);
-  --kicker-fill: linear-gradient(180deg, #fff2cc 0%, #ffd25e 50%, #f8bd49 100%);
+  --kicker-fill: linear-gradient(180deg, #fff2cc 0%, #ffd25e 50%, #f5c84a 100%);
   --heading: var(--logo-highlight);
   --metal-solid: #fdc650;
-  --metal-fill: linear-gradient(180deg, #fff2cc 0%, #ffe780 12%, #ffd25e 30%, #fffbe8 39%, #fff2c4 44%, #fdc650 52%, #f8bd49 66%, #e5aa3c 84%, #f1882e 100%);
-  --metal-emboss: drop-shadow(0 -1px 0 rgba(255, 242, 150, 0.55)) drop-shadow(1px 0 0 #e3751e) drop-shadow(-1px 0 0 #e3751e) drop-shadow(0 1px 0 #e3751e) drop-shadow(0 1px 0 #a8480c) drop-shadow(0 4px 5px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 12px rgba(255, 196, 90, 0.3));
-  --metal-emboss-sm: drop-shadow(0 -1px 0 rgba(255, 242, 150, 0.45)) drop-shadow(0 1px 0 #e3751e) drop-shadow(0 1px 0 #a8480c) drop-shadow(0 3px 4px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 8px rgba(255, 196, 90, 0.22));
-  --metal-emboss-hero: drop-shadow(0 -1px 0 rgba(255, 242, 150, 0.6)) drop-shadow(1px 0 0 #e3751e) drop-shadow(-1px 0 0 #e3751e) drop-shadow(0 1px 0 #e3751e) drop-shadow(0 2px 0 #a8480c) drop-shadow(0 6px 10px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 16px rgba(255, 196, 90, 0.3));
-  --metal-fallback-shadow: 1px 0 0 #e3751e, -1px 0 0 #e3751e, 0 -1px 0 #e3751e, 0 1px 0 #e3751e, 0 2px 0 #a8480c, 0 4px 8px rgba(0, 0, 0, 0.55);
-  --metal-fallback-shadow-sm: 0 1px 0 #e3751e, 0 2px 0 #a8480c, 0 3px 5px rgba(0, 0, 0, 0.5);
+  --metal-fill: linear-gradient(180deg, #fff2cc 0%, #ffe780 12%, #ffd25e 30%, #fffbe8 39%, #fff2c4 44%, #fdc650 52%, #f5c84a 66%, #d4af37 84%, #c9a227 100%);
+  --metal-emboss: drop-shadow(0 -1px 0 rgba(255, 242, 150, 0.55)) drop-shadow(1px 0 0 #4b3a9a) drop-shadow(-1px 0 0 #4b3a9a) drop-shadow(0 1px 0 #4b3a9a) drop-shadow(0 1px 0 #1e1446) drop-shadow(0 4px 5px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 12px rgba(245, 200, 74, 0.3));
+  --metal-emboss-sm: drop-shadow(0 -1px 0 rgba(255, 242, 150, 0.45)) drop-shadow(0 1px 0 #4b3a9a) drop-shadow(0 1px 0 #1e1446) drop-shadow(0 3px 4px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 8px rgba(245, 200, 74, 0.22));
+  --metal-emboss-hero: drop-shadow(0 -1px 0 rgba(255, 242, 150, 0.6)) drop-shadow(1px 0 0 #4b3a9a) drop-shadow(-1px 0 0 #4b3a9a) drop-shadow(0 1px 0 #4b3a9a) drop-shadow(0 2px 0 #1e1446) drop-shadow(0 6px 10px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 16px rgba(245, 200, 74, 0.3));
+  --metal-fallback-shadow: 1px 0 0 #4b3a9a, -1px 0 0 #4b3a9a, 0 -1px 0 #4b3a9a, 0 1px 0 #4b3a9a, 0 2px 0 #1e1446, 0 4px 8px rgba(0, 0, 0, 0.55);
+  --metal-fallback-shadow-sm: 0 1px 0 #4b3a9a, 0 2px 0 #1e1446, 0 3px 5px rgba(0, 0, 0, 0.5);
   --heading-fill: var(--metal-fill);
   --heading-emboss: var(--metal-emboss);
   --name-emboss: var(--metal-emboss-sm);
   --kicker-emboss: drop-shadow(0 1px 0 rgba(0, 0, 0, 0.75));
   --accent-bar: linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0.12) 32%, rgba(255, 255, 255, 0) 52%, rgba(0, 0, 0, 0.3) 100%), linear-gradient(90deg, #c99a3a 0%, #f0c768 30%, #fffaf0 48%, #b8862b 72%, #8e1f2f 100%);
-  --accent-bar-shadow: inset 0 1px 0 rgba(255, 244, 214, 0.75), inset 0 -1px 0 rgba(0, 0, 0, 0.5), inset 1px 0 0 rgba(255, 244, 214, 0.4), 0 0 7px rgba(132, 104, 255, 0.4);
+  --accent-bar-shadow: inset 0 1px 0 rgba(255, 251, 232, 0.75), inset 0 -1px 0 rgba(0, 0, 0, 0.5), inset 1px 0 0 rgba(255, 251, 232, 0.4), 0 0 7px rgba(132, 104, 255, 0.4);
   --accent-bar-drop: rgba(0, 0, 0, 0.7);
   --accent-bar-v: linear-gradient(90deg, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0) 45%, rgba(0, 0, 0, 0.3) 100%), linear-gradient(180deg, #c99a3a 0%, #f0c768 30%, #fffaf0 48%, #b8862b 72%, #8e1f2f 100%);
-  --panel-fill: linear-gradient(180deg, #232120 0%, #1b1a19 52%, #161514 100%);
-  --panel-border: rgba(254, 211, 157, 0.12);
-  --panel-shadow: inset 0 1px 0 rgba(255, 236, 204, 0.08), inset 0 -1px 0 rgba(0, 0, 0, 0.55), 0 1px 0 rgba(0, 0, 0, 0.7), 0 3px 8px rgba(0, 0, 0, 0.45), 0 16px 32px -14px rgba(0, 0, 0, 0.8);
-  --band-fill: linear-gradient(180deg, #1c1b1a 0%, #151413 100%);
-  --band-shadow: inset 0 1px 0 rgba(255, 236, 204, 0.06), inset 0 -1px 0 rgba(0, 0, 0, 0.6);
-  --page-base: #131211;
-  --page-wash: radial-gradient(80rem 34rem at 50% -6rem, rgba(253, 136, 49, 0.05), rgba(253, 136, 49, 0) 70%), radial-gradient(60rem 48rem at 105% 55%, rgba(176, 186, 204, 0.05), rgba(176, 186, 204, 0) 70%), radial-gradient(60rem 48rem at -5% 85%, rgba(230, 200, 140, 0.04), rgba(230, 200, 140, 0) 70%), linear-gradient(180deg, #141311 0%, #121110 55%, #0f0e0d 100%);
-  --toggle-border: rgba(254, 211, 157, 0.45);
-  --toggle-bg: linear-gradient(180deg, #2a2826, #1a1918);
+  --panel-fill: linear-gradient(180deg, #1e1a39 0%, #17152d 52%, #131125 100%);
+  --panel-border: rgba(240, 211, 106, 0.12);
+  --panel-shadow: inset 0 1px 0 rgba(240, 211, 106, 0.08), inset 0 -1px 0 rgba(0, 0, 0, 0.55), 0 1px 0 rgba(0, 0, 0, 0.7), 0 3px 8px rgba(0, 0, 0, 0.45), 0 16px 32px -14px rgba(0, 0, 0, 0.8);
+  --band-fill: linear-gradient(180deg, #18162f 0%, #121024 100%);
+  --band-shadow: inset 0 1px 0 rgba(240, 211, 106, 0.06), inset 0 -1px 0 rgba(0, 0, 0, 0.6);
+  --page-base: #100e20;
+  --page-wash: radial-gradient(80rem 34rem at 50% -6rem, rgba(75, 58, 154, 0.22), rgba(75, 58, 154, 0) 70%), radial-gradient(60rem 48rem at 105% 55%, rgba(176, 186, 204, 0.05), rgba(176, 186, 204, 0) 70%), radial-gradient(60rem 48rem at -5% 85%, rgba(240, 211, 106, 0.05), rgba(240, 211, 106, 0) 70%), linear-gradient(180deg, #100e1f 0%, #0d0b1a 55%, #0a0814 100%);
+  --toggle-border: rgba(240, 211, 106, 0.45);
+  --toggle-bg: linear-gradient(180deg, #242043, #16142c);
   --toggle-color: var(--logo-body);
-  --frame: #0e0d0b;
-  --quote-fill: rgba(255, 236, 204, 0.03);
+  --frame: #0c0a17;
+  --quote-fill: rgba(240, 211, 106, 0.03);
 }
 
 /* ACITY-VELVET-1: keep the three theme blocks below in sync with :root. */
@@ -87,13 +87,13 @@
     --kicker: #3a2a7a;
     --kicker-fill: linear-gradient(180deg, #3a2a7a 0%, #3a2a7a 100%);
     --heading: #3a2a7a;
-    --metal-solid: #f3b146;
-    --metal-fill: linear-gradient(180deg, #feedbf 0%, #ffd46c 12%, #fabe55 30%, #fffaea 39%, #fee8b5 44%, #f3b146 52%, #f1a739 66%, #e0922e 84%, #e2711d 100%);
-    --metal-emboss: drop-shadow(0 -1px 0 rgba(255, 255, 255, 0.75)) drop-shadow(1px 0 0 #c1550e) drop-shadow(-1px 0 0 #c1550e) drop-shadow(0 -1px 0 #c1550e) drop-shadow(0 1px 0 #c1550e) drop-shadow(0 1px 0 #8f3f0c) drop-shadow(0 1px 1px rgba(36, 22, 54, 0.45)) drop-shadow(0 4px 6px rgba(36, 22, 54, 0.32));
-    --metal-emboss-sm: drop-shadow(1px 0 0 #c1550e) drop-shadow(-1px 0 0 #c1550e) drop-shadow(0 -1px 0 #c1550e) drop-shadow(0 1px 0 #c1550e) drop-shadow(0 1px 0 #8f3f0c) drop-shadow(0 1px 1px rgba(36, 22, 54, 0.4)) drop-shadow(0 2px 4px rgba(36, 22, 54, 0.28));
-    --metal-emboss-hero: drop-shadow(1px 0 0 #c1550e) drop-shadow(-1px 0 0 #c1550e) drop-shadow(0 -1px 0 #c1550e) drop-shadow(0 1px 0 #c1550e) drop-shadow(0 2px 0 #8f3f0c) drop-shadow(0 6px 10px rgba(0, 0, 0, 0.6));
-    --metal-fallback-shadow: 1px 0 0 #c1550e, -1px 0 0 #c1550e, 0 -1px 0 #c1550e, 0 1px 0 #c1550e, 0 2px 0 #8f3f0c, 0 3px 6px rgba(36, 22, 54, 0.4);
-    --metal-fallback-shadow-sm: 1px 0 0 #c1550e, -1px 0 0 #c1550e, 0 -1px 0 #c1550e, 0 1px 0 #c1550e, 0 2px 0 #8f3f0c, 0 2px 4px rgba(36, 22, 54, 0.35);
+    --metal-solid: #efc03a;
+    --metal-fill: linear-gradient(180deg, #fdf0b8 0%, #ffd46c 12%, #f5c84a 30%, #fffaea 39%, #fbe9a0 44%, #efc03a 52%, #e5b92f 66%, #c9a227 84%, #b8862b 100%);
+    --metal-emboss: drop-shadow(0 -1px 0 rgba(255, 255, 255, 0.75)) drop-shadow(1px 0 0 #2f2766) drop-shadow(-1px 0 0 #2f2766) drop-shadow(0 -1px 0 #2f2766) drop-shadow(0 1px 0 #2f2766) drop-shadow(0 1px 0 #1e1446) drop-shadow(0 1px 1px rgba(36, 22, 54, 0.45)) drop-shadow(0 4px 6px rgba(36, 22, 54, 0.32));
+    --metal-emboss-sm: drop-shadow(1px 0 0 #2f2766) drop-shadow(-1px 0 0 #2f2766) drop-shadow(0 -1px 0 #2f2766) drop-shadow(0 1px 0 #2f2766) drop-shadow(0 1px 0 #1e1446) drop-shadow(0 1px 1px rgba(36, 22, 54, 0.4)) drop-shadow(0 2px 4px rgba(36, 22, 54, 0.28));
+    --metal-emboss-hero: drop-shadow(1px 0 0 #2f2766) drop-shadow(-1px 0 0 #2f2766) drop-shadow(0 -1px 0 #2f2766) drop-shadow(0 1px 0 #2f2766) drop-shadow(0 2px 0 #1e1446) drop-shadow(0 6px 10px rgba(0, 0, 0, 0.6));
+    --metal-fallback-shadow: 1px 0 0 #2f2766, -1px 0 0 #2f2766, 0 -1px 0 #2f2766, 0 1px 0 #2f2766, 0 2px 0 #1e1446, 0 3px 6px rgba(36, 22, 54, 0.4);
+    --metal-fallback-shadow-sm: 1px 0 0 #2f2766, -1px 0 0 #2f2766, 0 -1px 0 #2f2766, 0 1px 0 #2f2766, 0 2px 0 #1e1446, 0 2px 4px rgba(36, 22, 54, 0.35);
     --heading-fill: var(--metal-fill);
     --heading-emboss: var(--metal-emboss);
     --name-emboss: var(--metal-emboss-sm);
@@ -108,7 +108,7 @@
     --band-fill: linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0.22) 100%);
     --band-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), inset 0 -1px 0 rgba(74, 58, 134, 0.1);
     --page-base: #e9e1f0;
-    --page-wash: radial-gradient(70% 22% at 8% 2%, rgba(233, 225, 240, 0.95), rgba(233, 225, 240, 0) 100%), radial-gradient(65% 20% at 96% 10%, rgba(221, 229, 249, 0.95), rgba(221, 229, 249, 0) 100%), radial-gradient(80% 18% at 4% 36%, rgba(246, 227, 232, 0.9), rgba(246, 227, 232, 0) 100%), radial-gradient(75% 20% at 100% 58%, rgba(223, 243, 230, 0.9), rgba(223, 243, 230, 0) 100%), radial-gradient(85% 20% at 20% 80%, rgba(221, 229, 249, 0.85), rgba(221, 229, 249, 0) 100%), radial-gradient(90% 18% at 70% 100%, rgba(252, 242, 212, 0.95), rgba(252, 242, 212, 0) 100%), linear-gradient(180deg, #e9e1f0 0%, #dde5f9 22%, #f6e3e8 44%, #dff3e6 66%, #e9e1f0 84%, #fcf2d4 100%);
+    --page-wash: radial-gradient(70% 22% at 8% 2%, rgba(233, 225, 240, 0.95), rgba(233, 225, 240, 0) 100%), radial-gradient(65% 20% at 96% 10%, rgba(214, 210, 240, 0.9), rgba(214, 210, 240, 0) 100%), radial-gradient(80% 18% at 4% 36%, rgba(226, 222, 246, 0.9), rgba(226, 222, 246, 0) 100%), radial-gradient(75% 20% at 100% 58%, rgba(222, 224, 240, 0.9), rgba(222, 224, 240, 0) 100%), radial-gradient(85% 20% at 20% 80%, rgba(214, 210, 240, 0.85), rgba(214, 210, 240, 0) 100%), radial-gradient(90% 18% at 70% 100%, rgba(240, 211, 106, 0.14), rgba(240, 211, 106, 0) 100%), linear-gradient(180deg, #e9e1f0 0%, #e2e1f6 22%, #e4def5 44%, #e0e4f3 66%, #e9e1f0 84%, #efecf8 100%);
     --toggle-border: #6b6f86;
     --toggle-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.45));
     --toggle-color: #2f2766;
@@ -119,49 +119,49 @@
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #131211;
-  --bg-elev: #1d1c1a;
-  --line: rgba(253, 181, 92, 0.16);
-  --text: #d8d3cd;
-  --muted: #b3ada6;
-  --soft: #b3ada6;
-  --caption: #b3ada6;
+  --bg: #100e20;
+  --bg-elev: #19162f;
+  --line: rgba(240, 211, 106, 0.16);
+  --text: #dedaea;
+  --muted: #b8b4cc;
+  --soft: #b8b4cc;
+  --caption: #b8b4cc;
   --link: var(--logo-highlight);
-  --link-hover: #fff6e4;
+  --link-hover: #fffbe8;
   --focus: var(--logo-highlight);
-  --nav: #dcd6cf;
-  --nav-current: rgba(253, 136, 49, 0.13);
+  --nav: #e2deee;
+  --nav-current: rgba(240, 211, 106, 0.13);
   --nav-current-ink: var(--logo-highlight);
   --kicker: var(--logo-outline);
-  --kicker-fill: linear-gradient(180deg, #fff2cc 0%, #ffd25e 50%, #f8bd49 100%);
+  --kicker-fill: linear-gradient(180deg, #fff2cc 0%, #ffd25e 50%, #f5c84a 100%);
   --heading: var(--logo-highlight);
   --metal-solid: #fdc650;
-  --metal-fill: linear-gradient(180deg, #fff2cc 0%, #ffe780 12%, #ffd25e 30%, #fffbe8 39%, #fff2c4 44%, #fdc650 52%, #f8bd49 66%, #e5aa3c 84%, #f1882e 100%);
-  --metal-emboss: drop-shadow(0 -1px 0 rgba(255, 242, 150, 0.55)) drop-shadow(1px 0 0 #e3751e) drop-shadow(-1px 0 0 #e3751e) drop-shadow(0 1px 0 #e3751e) drop-shadow(0 1px 0 #a8480c) drop-shadow(0 4px 5px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 12px rgba(255, 196, 90, 0.3));
-  --metal-emboss-sm: drop-shadow(0 -1px 0 rgba(255, 242, 150, 0.45)) drop-shadow(0 1px 0 #e3751e) drop-shadow(0 1px 0 #a8480c) drop-shadow(0 3px 4px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 8px rgba(255, 196, 90, 0.22));
-  --metal-emboss-hero: drop-shadow(0 -1px 0 rgba(255, 242, 150, 0.6)) drop-shadow(1px 0 0 #e3751e) drop-shadow(-1px 0 0 #e3751e) drop-shadow(0 1px 0 #e3751e) drop-shadow(0 2px 0 #a8480c) drop-shadow(0 6px 10px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 16px rgba(255, 196, 90, 0.3));
-  --metal-fallback-shadow: 1px 0 0 #e3751e, -1px 0 0 #e3751e, 0 -1px 0 #e3751e, 0 1px 0 #e3751e, 0 2px 0 #a8480c, 0 4px 8px rgba(0, 0, 0, 0.55);
-  --metal-fallback-shadow-sm: 0 1px 0 #e3751e, 0 2px 0 #a8480c, 0 3px 5px rgba(0, 0, 0, 0.5);
+  --metal-fill: linear-gradient(180deg, #fff2cc 0%, #ffe780 12%, #ffd25e 30%, #fffbe8 39%, #fff2c4 44%, #fdc650 52%, #f5c84a 66%, #d4af37 84%, #c9a227 100%);
+  --metal-emboss: drop-shadow(0 -1px 0 rgba(255, 242, 150, 0.55)) drop-shadow(1px 0 0 #4b3a9a) drop-shadow(-1px 0 0 #4b3a9a) drop-shadow(0 1px 0 #4b3a9a) drop-shadow(0 1px 0 #1e1446) drop-shadow(0 4px 5px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 12px rgba(245, 200, 74, 0.3));
+  --metal-emboss-sm: drop-shadow(0 -1px 0 rgba(255, 242, 150, 0.45)) drop-shadow(0 1px 0 #4b3a9a) drop-shadow(0 1px 0 #1e1446) drop-shadow(0 3px 4px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 8px rgba(245, 200, 74, 0.22));
+  --metal-emboss-hero: drop-shadow(0 -1px 0 rgba(255, 242, 150, 0.6)) drop-shadow(1px 0 0 #4b3a9a) drop-shadow(-1px 0 0 #4b3a9a) drop-shadow(0 1px 0 #4b3a9a) drop-shadow(0 2px 0 #1e1446) drop-shadow(0 6px 10px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 16px rgba(245, 200, 74, 0.3));
+  --metal-fallback-shadow: 1px 0 0 #4b3a9a, -1px 0 0 #4b3a9a, 0 -1px 0 #4b3a9a, 0 1px 0 #4b3a9a, 0 2px 0 #1e1446, 0 4px 8px rgba(0, 0, 0, 0.55);
+  --metal-fallback-shadow-sm: 0 1px 0 #4b3a9a, 0 2px 0 #1e1446, 0 3px 5px rgba(0, 0, 0, 0.5);
   --heading-fill: var(--metal-fill);
   --heading-emboss: var(--metal-emboss);
   --name-emboss: var(--metal-emboss-sm);
   --kicker-emboss: drop-shadow(0 1px 0 rgba(0, 0, 0, 0.75));
   --accent-bar: linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0.12) 32%, rgba(255, 255, 255, 0) 52%, rgba(0, 0, 0, 0.3) 100%), linear-gradient(90deg, #c99a3a 0%, #f0c768 30%, #fffaf0 48%, #b8862b 72%, #8e1f2f 100%);
-  --accent-bar-shadow: inset 0 1px 0 rgba(255, 244, 214, 0.75), inset 0 -1px 0 rgba(0, 0, 0, 0.5), inset 1px 0 0 rgba(255, 244, 214, 0.4), 0 0 7px rgba(132, 104, 255, 0.4);
+  --accent-bar-shadow: inset 0 1px 0 rgba(255, 251, 232, 0.75), inset 0 -1px 0 rgba(0, 0, 0, 0.5), inset 1px 0 0 rgba(255, 251, 232, 0.4), 0 0 7px rgba(132, 104, 255, 0.4);
   --accent-bar-drop: rgba(0, 0, 0, 0.7);
   --accent-bar-v: linear-gradient(90deg, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0) 45%, rgba(0, 0, 0, 0.3) 100%), linear-gradient(180deg, #c99a3a 0%, #f0c768 30%, #fffaf0 48%, #b8862b 72%, #8e1f2f 100%);
-  --panel-fill: linear-gradient(180deg, #232120 0%, #1b1a19 52%, #161514 100%);
-  --panel-border: rgba(254, 211, 157, 0.12);
-  --panel-shadow: inset 0 1px 0 rgba(255, 236, 204, 0.08), inset 0 -1px 0 rgba(0, 0, 0, 0.55), 0 1px 0 rgba(0, 0, 0, 0.7), 0 3px 8px rgba(0, 0, 0, 0.45), 0 16px 32px -14px rgba(0, 0, 0, 0.8);
-  --band-fill: linear-gradient(180deg, #1c1b1a 0%, #151413 100%);
-  --band-shadow: inset 0 1px 0 rgba(255, 236, 204, 0.06), inset 0 -1px 0 rgba(0, 0, 0, 0.6);
-  --page-base: #131211;
-  --page-wash: radial-gradient(80rem 34rem at 50% -6rem, rgba(253, 136, 49, 0.05), rgba(253, 136, 49, 0) 70%), radial-gradient(60rem 48rem at 105% 55%, rgba(176, 186, 204, 0.05), rgba(176, 186, 204, 0) 70%), radial-gradient(60rem 48rem at -5% 85%, rgba(230, 200, 140, 0.04), rgba(230, 200, 140, 0) 70%), linear-gradient(180deg, #141311 0%, #121110 55%, #0f0e0d 100%);
-  --toggle-border: rgba(254, 211, 157, 0.45);
-  --toggle-bg: linear-gradient(180deg, #2a2826, #1a1918);
+  --panel-fill: linear-gradient(180deg, #1e1a39 0%, #17152d 52%, #131125 100%);
+  --panel-border: rgba(240, 211, 106, 0.12);
+  --panel-shadow: inset 0 1px 0 rgba(240, 211, 106, 0.08), inset 0 -1px 0 rgba(0, 0, 0, 0.55), 0 1px 0 rgba(0, 0, 0, 0.7), 0 3px 8px rgba(0, 0, 0, 0.45), 0 16px 32px -14px rgba(0, 0, 0, 0.8);
+  --band-fill: linear-gradient(180deg, #18162f 0%, #121024 100%);
+  --band-shadow: inset 0 1px 0 rgba(240, 211, 106, 0.06), inset 0 -1px 0 rgba(0, 0, 0, 0.6);
+  --page-base: #100e20;
+  --page-wash: radial-gradient(80rem 34rem at 50% -6rem, rgba(75, 58, 154, 0.22), rgba(75, 58, 154, 0) 70%), radial-gradient(60rem 48rem at 105% 55%, rgba(176, 186, 204, 0.05), rgba(176, 186, 204, 0) 70%), radial-gradient(60rem 48rem at -5% 85%, rgba(240, 211, 106, 0.05), rgba(240, 211, 106, 0) 70%), linear-gradient(180deg, #100e1f 0%, #0d0b1a 55%, #0a0814 100%);
+  --toggle-border: rgba(240, 211, 106, 0.45);
+  --toggle-bg: linear-gradient(180deg, #242043, #16142c);
   --toggle-color: var(--logo-body);
-  --frame: #0e0d0b;
-  --quote-fill: rgba(255, 236, 204, 0.03);
+  --frame: #0c0a17;
+  --quote-fill: rgba(240, 211, 106, 0.03);
 }
 
 html[data-theme="light"] {
@@ -182,13 +182,13 @@ html[data-theme="light"] {
   --kicker: #3a2a7a;
   --kicker-fill: linear-gradient(180deg, #3a2a7a 0%, #3a2a7a 100%);
   --heading: #3a2a7a;
-  --metal-solid: #f3b146;
-  --metal-fill: linear-gradient(180deg, #feedbf 0%, #ffd46c 12%, #fabe55 30%, #fffaea 39%, #fee8b5 44%, #f3b146 52%, #f1a739 66%, #e0922e 84%, #e2711d 100%);
-  --metal-emboss: drop-shadow(0 -1px 0 rgba(255, 255, 255, 0.75)) drop-shadow(1px 0 0 #c1550e) drop-shadow(-1px 0 0 #c1550e) drop-shadow(0 -1px 0 #c1550e) drop-shadow(0 1px 0 #c1550e) drop-shadow(0 1px 0 #8f3f0c) drop-shadow(0 1px 1px rgba(36, 22, 54, 0.45)) drop-shadow(0 4px 6px rgba(36, 22, 54, 0.32));
-  --metal-emboss-sm: drop-shadow(1px 0 0 #c1550e) drop-shadow(-1px 0 0 #c1550e) drop-shadow(0 -1px 0 #c1550e) drop-shadow(0 1px 0 #c1550e) drop-shadow(0 1px 0 #8f3f0c) drop-shadow(0 1px 1px rgba(36, 22, 54, 0.4)) drop-shadow(0 2px 4px rgba(36, 22, 54, 0.28));
-  --metal-emboss-hero: drop-shadow(1px 0 0 #c1550e) drop-shadow(-1px 0 0 #c1550e) drop-shadow(0 -1px 0 #c1550e) drop-shadow(0 1px 0 #c1550e) drop-shadow(0 2px 0 #8f3f0c) drop-shadow(0 6px 10px rgba(0, 0, 0, 0.6));
-  --metal-fallback-shadow: 1px 0 0 #c1550e, -1px 0 0 #c1550e, 0 -1px 0 #c1550e, 0 1px 0 #c1550e, 0 2px 0 #8f3f0c, 0 3px 6px rgba(36, 22, 54, 0.4);
-  --metal-fallback-shadow-sm: 1px 0 0 #c1550e, -1px 0 0 #c1550e, 0 -1px 0 #c1550e, 0 1px 0 #c1550e, 0 2px 0 #8f3f0c, 0 2px 4px rgba(36, 22, 54, 0.35);
+  --metal-solid: #efc03a;
+  --metal-fill: linear-gradient(180deg, #fdf0b8 0%, #ffd46c 12%, #f5c84a 30%, #fffaea 39%, #fbe9a0 44%, #efc03a 52%, #e5b92f 66%, #c9a227 84%, #b8862b 100%);
+  --metal-emboss: drop-shadow(0 -1px 0 rgba(255, 255, 255, 0.75)) drop-shadow(1px 0 0 #2f2766) drop-shadow(-1px 0 0 #2f2766) drop-shadow(0 -1px 0 #2f2766) drop-shadow(0 1px 0 #2f2766) drop-shadow(0 1px 0 #1e1446) drop-shadow(0 1px 1px rgba(36, 22, 54, 0.45)) drop-shadow(0 4px 6px rgba(36, 22, 54, 0.32));
+  --metal-emboss-sm: drop-shadow(1px 0 0 #2f2766) drop-shadow(-1px 0 0 #2f2766) drop-shadow(0 -1px 0 #2f2766) drop-shadow(0 1px 0 #2f2766) drop-shadow(0 1px 0 #1e1446) drop-shadow(0 1px 1px rgba(36, 22, 54, 0.4)) drop-shadow(0 2px 4px rgba(36, 22, 54, 0.28));
+  --metal-emboss-hero: drop-shadow(1px 0 0 #2f2766) drop-shadow(-1px 0 0 #2f2766) drop-shadow(0 -1px 0 #2f2766) drop-shadow(0 1px 0 #2f2766) drop-shadow(0 2px 0 #1e1446) drop-shadow(0 6px 10px rgba(0, 0, 0, 0.6));
+  --metal-fallback-shadow: 1px 0 0 #2f2766, -1px 0 0 #2f2766, 0 -1px 0 #2f2766, 0 1px 0 #2f2766, 0 2px 0 #1e1446, 0 3px 6px rgba(36, 22, 54, 0.4);
+  --metal-fallback-shadow-sm: 1px 0 0 #2f2766, -1px 0 0 #2f2766, 0 -1px 0 #2f2766, 0 1px 0 #2f2766, 0 2px 0 #1e1446, 0 2px 4px rgba(36, 22, 54, 0.35);
   --heading-fill: var(--metal-fill);
   --heading-emboss: var(--metal-emboss);
   --name-emboss: var(--metal-emboss-sm);
@@ -203,7 +203,7 @@ html[data-theme="light"] {
   --band-fill: linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0.22) 100%);
   --band-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), inset 0 -1px 0 rgba(74, 58, 134, 0.1);
   --page-base: #e9e1f0;
-  --page-wash: radial-gradient(70% 22% at 8% 2%, rgba(233, 225, 240, 0.95), rgba(233, 225, 240, 0) 100%), radial-gradient(65% 20% at 96% 10%, rgba(221, 229, 249, 0.95), rgba(221, 229, 249, 0) 100%), radial-gradient(80% 18% at 4% 36%, rgba(246, 227, 232, 0.9), rgba(246, 227, 232, 0) 100%), radial-gradient(75% 20% at 100% 58%, rgba(223, 243, 230, 0.9), rgba(223, 243, 230, 0) 100%), radial-gradient(85% 20% at 20% 80%, rgba(221, 229, 249, 0.85), rgba(221, 229, 249, 0) 100%), radial-gradient(90% 18% at 70% 100%, rgba(252, 242, 212, 0.95), rgba(252, 242, 212, 0) 100%), linear-gradient(180deg, #e9e1f0 0%, #dde5f9 22%, #f6e3e8 44%, #dff3e6 66%, #e9e1f0 84%, #fcf2d4 100%);
+  --page-wash: radial-gradient(70% 22% at 8% 2%, rgba(233, 225, 240, 0.95), rgba(233, 225, 240, 0) 100%), radial-gradient(65% 20% at 96% 10%, rgba(214, 210, 240, 0.9), rgba(214, 210, 240, 0) 100%), radial-gradient(80% 18% at 4% 36%, rgba(226, 222, 246, 0.9), rgba(226, 222, 246, 0) 100%), radial-gradient(75% 20% at 100% 58%, rgba(222, 224, 240, 0.9), rgba(222, 224, 240, 0) 100%), radial-gradient(85% 20% at 20% 80%, rgba(214, 210, 240, 0.85), rgba(214, 210, 240, 0) 100%), radial-gradient(90% 18% at 70% 100%, rgba(240, 211, 106, 0.14), rgba(240, 211, 106, 0) 100%), linear-gradient(180deg, #e9e1f0 0%, #e2e1f6 22%, #e4def5 44%, #e0e4f3 66%, #e9e1f0 84%, #efecf8 100%);
   --toggle-border: #6b6f86;
   --toggle-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.45));
   --toggle-color: #2f2766;
@@ -243,7 +243,7 @@ body {
   left: 0.75rem;
   top: 0.75rem;
   transform: translateY(-160%);
-  background: linear-gradient(180deg, #fed39d, #fd8831);
+  background: linear-gradient(180deg, #f7e08f, #f5c84a);
   color: var(--accent-ink);
   padding: 0.55rem 0.8rem;
   border-radius: 0.4rem;
@@ -349,11 +349,11 @@ html[data-theme="light"] img.logo-art-light {
 /* Dark mode: soft depth shadow plus a warm gold glow; light mode (below)
    gets a soft neutral drop shadow. */
 .logo-link img {
-  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 16px rgba(255, 196, 90, 0.3));
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 16px rgba(245, 200, 74, 0.3));
 }
 
 .footer-mark {
-  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5)) drop-shadow(0 0 8px rgba(255, 196, 90, 0.26));
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5)) drop-shadow(0 0 8px rgba(245, 200, 74, 0.26));
 }
 
 .logo-link img {
@@ -704,7 +704,7 @@ h2 {
   align-items: flex-end;
   min-height: 72vh;
   overflow: hidden;
-  background: #0e0d0b;
+  background: #0c0a17;
 }
 
 .hero-media picture,
@@ -772,7 +772,7 @@ h2 {
   color: var(--hero-kicker);
   background: var(--hero-chip);
   border-radius: 0.3rem;
-  box-shadow: inset 0 1px 0 rgba(255, 236, 204, 0.1), 0 2px 8px rgba(0, 0, 0, 0.4);
+  box-shadow: inset 0 1px 0 rgba(240, 211, 106, 0.1), 0 2px 8px rgba(0, 0, 0, 0.4);
   -webkit-text-fill-color: currentColor;
   filter: none;
 }
