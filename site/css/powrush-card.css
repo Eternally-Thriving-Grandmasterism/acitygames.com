@@ -9,23 +9,23 @@
    shadow follow the theme. */
 :root {
   --pcard-frame: linear-gradient(135deg, #7a5a22 0%, #c99a3a 16%, #f0c768 34%, #fffaf0 50%, #e2bd66 66%, #b8862b 84%, #6e5020 100%);
-  --pcard-shadow: inset 0 1px 0 rgba(255, 244, 222, 0.35), 0 2px 0 rgba(0, 0, 0, 0.7), 0 10px 22px rgba(0, 0, 0, 0.5), 0 28px 48px -20px rgba(0, 0, 0, 0.85);
+  --pcard-shadow: inset 0 1px 0 rgba(240, 211, 106, 0.35), 0 2px 0 rgba(0, 0, 0, 0.7), 0 10px 22px rgba(0, 0, 0, 0.5), 0 28px 48px -20px rgba(0, 0, 0, 0.85);
 }
 
 @media (prefers-color-scheme: light) {
   :root:not([data-theme]) {
-    --pcard-frame: linear-gradient(135deg, #a9a3bd 0%, #d9d5e6 16%, #f6f3fb 34%, #fffdf6 50%, #eadcae 66%, #c9b072 84%, #9a8a62 100%);
+    --pcard-frame: linear-gradient(135deg, #a9a3bd 0%, #d9d5e6 16%, #f6f3fb 34%, #fdfcff 50%, #e4e1f0 66%, #bbb7d2 84%, #8d89a8 100%);
     --pcard-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 2px 2px rgba(30, 20, 70, 0.16), 0 10px 20px rgba(30, 20, 70, 0.16), 0 28px 44px -20px rgba(30, 20, 70, 0.45);
   }
 }
 
 html[data-theme="dark"] {
   --pcard-frame: linear-gradient(135deg, #7a5a22 0%, #c99a3a 16%, #f0c768 34%, #fffaf0 50%, #e2bd66 66%, #b8862b 84%, #6e5020 100%);
-  --pcard-shadow: inset 0 1px 0 rgba(255, 244, 222, 0.35), 0 2px 0 rgba(0, 0, 0, 0.7), 0 10px 22px rgba(0, 0, 0, 0.5), 0 28px 48px -20px rgba(0, 0, 0, 0.85);
+  --pcard-shadow: inset 0 1px 0 rgba(240, 211, 106, 0.35), 0 2px 0 rgba(0, 0, 0, 0.7), 0 10px 22px rgba(0, 0, 0, 0.5), 0 28px 48px -20px rgba(0, 0, 0, 0.85);
 }
 
 html[data-theme="light"] {
-  --pcard-frame: linear-gradient(135deg, #a9a3bd 0%, #d9d5e6 16%, #f6f3fb 34%, #fffdf6 50%, #eadcae 66%, #c9b072 84%, #9a8a62 100%);
+  --pcard-frame: linear-gradient(135deg, #a9a3bd 0%, #d9d5e6 16%, #f6f3fb 34%, #fdfcff 50%, #e4e1f0 66%, #bbb7d2 84%, #8d89a8 100%);
   --pcard-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 2px 2px rgba(30, 20, 70, 0.16), 0 10px 20px rgba(30, 20, 70, 0.16), 0 28px 44px -20px rgba(30, 20, 70, 0.45);
 }
 
