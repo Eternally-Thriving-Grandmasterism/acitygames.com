@@ -2,7 +2,7 @@ Licence note: the LICENSE file is the only licence for this repository. Older me
 
 # Autonomicity Games
 
-Static website for Autonomicity Games Inc. Sherif Botros is the founder and current steward.
+Static website for Autonomicity Games Inc. Sherif (AlphaProMega) Botros is the founder and current steward.
 
 The pages live in [`site/`](site/). GitHub Pages is set up to publish that folder only. `README.md` and `LICENSE` stay at the repository root and are not part of the published site.
 
