@@ -1,8 +1,9 @@
-/* SALES-FUNNELS-1 (Dec 21 2026, draft for Mate's review): revenue-focused nav highlights,
+/* SALES-FUNNELS-1 (Dec 21 2026, draft for Mate's review):
    RATHOR.AI(TM) Commercial Licensing page, Living Thunder comics + wholesale page.
-   Uses the site's house tokens (metallic gold, deep royal purple). */
-nav a.nav-hl { font-weight: 700; box-shadow: inset 0 0 0 1px rgba(240, 211, 106, 0.55); }
-nav a.nav-hl[aria-current="page"] { box-shadow: inset 0 0 0 2px rgba(240, 211, 106, 0.85); }
+   Uses the site's house tokens (metallic gold, deep royal purple).
+   NAV-UNIFORM-1 (Dec 21 2026): the permanent nav highlights on Comics and
+   RATHOR.AI(TM) Licensing are removed; every nav link uses the shared default
+   style and only the current page is marked (aria-current="page"). */
 
 .sf-hero { padding: 3rem 0 2.2rem; text-align: center; border-bottom: 1px solid rgba(240, 211, 106, 0.28); background: radial-gradient(ellipse at 50% 0%, rgba(59, 48, 128, 0.45), transparent 70%); }
 .sf-hero-compact { padding: 2.2rem 0 1.6rem; }
