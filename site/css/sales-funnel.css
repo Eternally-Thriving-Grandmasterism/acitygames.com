@@ -1,8 +1,9 @@
-/* SALES-FUNNELS-1 (Dec 21 2026, draft for Mate's review): revenue-focused nav highlights,
+/* SALES-FUNNELS-1 (Dec 21 2026, draft for Mate's review):
    RATHOR.AI(TM) Commercial Licensing page, Living Thunder comics + wholesale page.
-   Uses the site's house tokens (metallic gold, deep royal purple). */
-nav a.nav-hl { font-weight: 700; box-shadow: inset 0 0 0 1px rgba(240, 211, 106, 0.55); }
-nav a.nav-hl[aria-current="page"] { box-shadow: inset 0 0 0 2px rgba(240, 211, 106, 0.85); }
+   Uses the site's house tokens (metallic gold, deep royal purple).
+   NAV-UNIFORM-1 (Dec 21 2026): the permanent nav highlights on Comics and
+   RATHOR.AI(TM) Licensing are removed; every nav link uses the shared default
+   style and only the current page is marked (aria-current="page"). */
 
 .sf-hero { padding: 3rem 0 2.2rem; text-align: center; border-bottom: 1px solid rgba(240, 211, 106, 0.28); background: radial-gradient(ellipse at 50% 0%, rgba(59, 48, 128, 0.45), transparent 70%); }
 .sf-hero-compact { padding: 2.2rem 0 1.6rem; }
@@ -24,13 +25,36 @@ nav a.nav-hl[aria-current="page"] { box-shadow: inset 0 0 0 2px rgba(240, 211, 1
 .sf-steps p { margin: 0; line-height: 1.55; flex: 1; }
 .sf-step-n { display: inline-flex; align-items: center; justify-content: center; width: 2.2rem; height: 2.2rem; border-radius: 999px; font-weight: 800; color: #1a1205; background: linear-gradient(135deg, #c9a227, #f0d36a 50%, #c9a227); }
 
-.sf-btn { display: inline-flex; align-items: center; justify-content: center; text-align: center; min-height: 44px; padding: 0.7rem 1.2rem; border-radius: 0.7rem; font-weight: 800; text-decoration: none; border: 2px solid #1e1446; line-height: 1.3; }
-.sf-btn:hover { text-decoration: none; filter: brightness(1.06); }
+.sf-btn { display: inline-flex; align-items: center; justify-content: center; text-align: center; min-height: 44px; padding: 0.7rem 1.25rem; border-radius: 0.75rem; font-weight: 700; letter-spacing: 0.01em; text-decoration: none; border: 1px solid transparent; line-height: 1.3; transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease, color 0.18s ease; }
+.sf-btn:hover { text-decoration: none; }
 .sf-btn:focus-visible { outline: 3px solid var(--focus, #f5c84a); outline-offset: 3px; }
-.sf-btn-primary { color: #1a1205; background: linear-gradient(135deg, #7a5a14 0%, #c9a227 16%, #f0d36a 34%, #fffbe8 50%, #f5c84a 66%, #c9a227 84%, #6e5012 100%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 3px 0 #3d2a08; }
-.sf-btn-secondary { color: #f0d36a; background: linear-gradient(160deg, #2a2260, #1d1748); border-color: rgba(240, 211, 106, 0.7); }
-html[data-theme="light"] .sf-btn-secondary { color: #f0d36a; }
-.sf-btn-soon { color: #f2edff; background: linear-gradient(160deg, #2a2260, #1d1748); border-color: rgba(240, 211, 106, 0.7); font-weight: 700; box-shadow: none; }
+/* SF-BTN-MODERN-1 (Dec 21 2026, Mate's review): modern satin-gold primary buttons replace the
+   glossy striped gradient, 2px dark border and hard 3px drop edge. Link hover colours from
+   style.css (a:hover) no longer recolour these buttons, so the label keeps AA contrast in
+   light and dark mode, at rest and on hover. */
+.sf-btn.sf-btn-primary:not(.sf-btn-soon),
+.sf-btn.sf-btn-primary:not(.sf-btn-soon):hover,
+.sf-btn.sf-btn-primary:not(.sf-btn-soon):focus-visible,
+.sf-btn.sf-btn-primary:not(.sf-btn-soon):active { color: #1a1205; -webkit-text-fill-color: #1a1205; }
+.sf-btn-primary:not(.sf-btn-soon) { background: linear-gradient(180deg, #f3d878 0%, #e6c25a 48%, #d4a93a 100%); border-color: rgba(110, 80, 18, 0.45); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38), 0 1px 2px rgba(20, 12, 40, 0.18), 0 6px 16px rgba(122, 90, 20, 0.22); }
+.sf-btn-primary:not(.sf-btn-soon):hover { background: linear-gradient(180deg, #f7e08f 0%, #ecc968 48%, #dbb043 100%); border-color: rgba(110, 80, 18, 0.6); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 2px 4px rgba(20, 12, 40, 0.18), 0 10px 22px rgba(122, 90, 20, 0.28); transform: translateY(-1px); }
+.sf-btn-primary:not(.sf-btn-soon):active { transform: translateY(0); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 1px 2px rgba(20, 12, 40, 0.2); }
+.sf-btn.sf-btn-secondary,
+.sf-btn.sf-btn-secondary:hover,
+.sf-btn.sf-btn-secondary:focus-visible,
+.sf-btn.sf-btn-secondary:active { color: #f0d36a; -webkit-text-fill-color: #f0d36a; }
+.sf-btn-secondary { background: linear-gradient(180deg, #2b2363 0%, #1f1950 100%); border-color: rgba(240, 211, 106, 0.5); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 1px 2px rgba(10, 7, 24, 0.25), 0 4px 12px rgba(10, 7, 24, 0.18); }
+.sf-btn-secondary:hover { background: linear-gradient(180deg, #332a72 0%, #251d5c 100%); border-color: rgba(240, 211, 106, 0.85); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 2px 4px rgba(10, 7, 24, 0.25), 0 8px 18px rgba(10, 7, 24, 0.22); transform: translateY(-1px); }
+.sf-btn.sf-btn-soon,
+.sf-btn.sf-btn-soon:hover,
+.sf-btn.sf-btn-soon:focus-visible,
+.sf-btn.sf-btn-soon:active { color: #f2edff; -webkit-text-fill-color: #f2edff; }
+.sf-btn-soon { background: linear-gradient(180deg, #2b2363 0%, #1f1950 100%); border-color: rgba(240, 211, 106, 0.5); font-weight: 700; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 1px 2px rgba(10, 7, 24, 0.25); }
+.sf-btn-soon:hover { background: linear-gradient(180deg, #332a72 0%, #251d5c 100%); border-color: rgba(240, 211, 106, 0.85); }
+@media (prefers-reduced-motion: reduce) {
+  .sf-btn { transition: none; }
+  .sf-btn:hover { transform: none; }
+}
 .sf-cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; margin: 0.6rem 0 0; }
 
 .sf-showcase { display: grid; gap: 1.5rem; align-items: center; }
