@@ -115,3 +115,24 @@
 .sf-card-featured { box-shadow: 0 0 0 2px rgba(240, 211, 106, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.12); }
 #coming-soon { display: none; }
 #coming-soon:target { display: block; position: fixed; left: 50%; bottom: 1.2rem; transform: translateX(-50%); z-index: 9999; max-width: min(92vw, 34rem); padding: 0.9rem 1.1rem; border-radius: 0.8rem; border: 2px solid #f0d36a; background: #1d1748; color: #f2edff; font: 600 0.98rem/1.45 system-ui, sans-serif; text-align: center; }
+
+/* SF-COMICS-LUSH-1 (Dec 21 2026, draft, Gate B): acitygames.com/comics.html only.
+   Replaces the flat dusty blue-violet panels (buy cards and wholesale panel) with
+   deep velvet-obsidian surfaces, gold hairline borders and warm ivory text, matching
+   the refreshed rathor.ai/comics.html. Light mode keeps the same dark luxe panels. */
+.sf-comics-page .sf-buy,
+.sf-comics-page .sf-panel {
+  background:
+    radial-gradient(120% 90% at 50% -10%, rgba(245, 200, 74, 0.12) 0%, rgba(245, 200, 74, 0) 55%),
+    radial-gradient(90% 70% at 100% 100%, rgba(92, 58, 170, 0.22) 0%, rgba(92, 58, 170, 0) 60%),
+    linear-gradient(165deg, #17131f 0%, #110e1a 50%, #0b0912 100%);
+  border: 1px solid rgba(245, 200, 74, 0.32);
+  color: #f6f1e4;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 18px 40px -22px rgba(0, 0, 0, 0.8);
+}
+.sf-comics-page .sf-buy { border-color: rgba(245, 200, 74, 0.45); }
+.sf-comics-page .sf-buy-price,
+.sf-comics-page .sf-panel p,
+.sf-comics-page .sf-terms li { color: #f6f1e4; }
+.sf-comics-page .sf-terms li { background: rgba(6, 5, 10, 0.55); border-color: rgba(245, 200, 74, 0.28); }
+.sf-comics-page .sf-cover img { border-width: 1px; box-shadow: 0 0 0 1px rgba(245, 200, 74, 0.2), 0 16px 34px -12px rgba(0, 0, 0, 0.75); }
