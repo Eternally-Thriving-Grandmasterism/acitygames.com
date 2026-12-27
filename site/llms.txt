@@ -8,6 +8,8 @@
 - About: https://acitygames.com/about.html
 - Powrush-MMO: https://acitygames.com/powrush.html
 - Rathor.ai: https://acitygames.com/rathor.html
+- Comics: https://acitygames.com/comics.html
+- RATHOR.AI™ Licensing: https://acitygames.com/licensing.html
 - Careers: https://acitygames.com/careers.html
 - Contact: https://acitygames.com/contact.html
 
@@ -17,7 +19,7 @@
 - Sherif (AlphaProMega) Botros is the founder and current steward of Autonomicity Games Inc. Since 2003 he has followed that star on his own.
 - Autonomicity Games Inc. was founded in Canada on March 17, 2016. The name has been a play on AGI since 2016. AGi is our play on two meanings: Autonomicity Games Inc., and Artificial Godly Intelligence, the ideal we build toward. It describes our aim, not what our products can do today.
 - acitygames.com is the company site. powrush.com is the game site. rathor.ai is the AI system site.
-- That work led to the Powrush universe, in development since 2016. Building Powrush led to Rathor.ai, the AI system behind rathor.ai. Ra-Thor now helps build Powrush-MMO. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif (AlphaProMega) Botros. AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. Ra-Thor™ and RATHOR.AI™ are trademarks of Autonomicity Games Inc.
+- That work led to the Powrush universe, in development since 2016. Building Powrush led to Rathor.ai, the AI system behind rathor.ai. Rathor.ai now helps build Powrush-MMO. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif (AlphaProMega) Botros. AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. RATHOR.AI™ is a trademark of Autonomicity Games Inc.
 - Since November 18, 2025, Sherif (AlphaProMega) Botros has run the company solo and fully AI-assisted.
 
 ## Powrush-MMO
@@ -56,11 +58,18 @@ The site shows concept art and trailer art only. The paintings are the Powrush u
 
 ## Rathor.ai
 
-- Ra-Thor may read the hour you played. It does not play that hour for you.
-- rathor.ai is the AI system site, separate on purpose, and the public face of Ra-Thor: https://rathor.ai
-- Building the Powrush universe led to Ra-Thor, and Ra-Thor now helps build Powrush-MMO. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif (AlphaProMega) Botros. AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. Ra-Thor™ and RATHOR.AI™ are trademarks of Autonomicity Games Inc.
+- Rathor.ai may read the hour you played. It does not play that hour for you.
+- rathor.ai is the AI system site, separate on purpose, and the public face of Rathor.ai: https://rathor.ai
+- Building the Powrush universe led to Rathor.ai, and Rathor.ai now helps build Powrush-MMO. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif (AlphaProMega) Botros. AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. RATHOR.AI™ is a trademark of Autonomicity Games Inc.
 - Rathor.ai is built to get effective and efficient work out of AI models. It runs under hard-coded ethics, catches errors instead of hiding them, and generates new ideas by recycling ideas. A human overrides every output.
 - Not certified.
+- RATHOR.AI™ governance and audit monorepo (Rathorai), public and source-available under AG-SML v1.2: https://github.com/Eternally-Thriving-Grandmasterism/Rathorai
+
+## Comics
+
+- RATHOR.AI™: Living Thunder — Season 1 Complete Collection (Issues #1–#12), created by Sherif (AlphaProMega) Botros. Issue 1 is in production. Not on sale yet.
+- Comics page: https://acitygames.com/comics.html
+- Comics page (all planned seasons): https://rathor.ai/comics.html
 
 ## Careers
 
