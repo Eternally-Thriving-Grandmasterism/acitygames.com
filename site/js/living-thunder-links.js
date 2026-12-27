@@ -15,7 +15,7 @@
  *
  *  WHILE A VALUE IS '#coming-soon' (or empty):
  *    the button stays a real, clickable placeholder link. Clicking it shows:
- *    "Coming soon on Amazon.ca & Amazon.com — currently in final Amazon KDP review"
+ *    "RATHOR.AI™: Living Thunder · Issue 1 in production. Not on sale yet."
  *
  *  RULES: never paste a guessed or placeholder ASIN. Only https://www.amazon.ca/
  *  and https://www.amazon.com/ URLs are accepted; anything else stays Coming Soon.
