@@ -62,7 +62,7 @@ The site shows concept art and trailer art only. The paintings are the Powrush u
 - rathor.ai is the AI system site, separate on purpose, and the public face of Rathor.ai: https://rathor.ai
 - Building the Powrush universe led to Rathor.ai, and Rathor.ai now helps build Powrush-MMO. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif (AlphaProMega) Botros. AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. RATHOR.AI™ is a trademark of Autonomicity Games Inc.
 - Rathor.ai is built to get effective and efficient work out of AI models. It runs under hard-coded ethics, catches errors instead of hiding them, and generates new ideas by recycling ideas. A human overrides every output.
-- Positioning (as posted on X on Dec 2, 2026): Ra-Thor / Rathor.ai is source-available research software from Autonomicity Games Inc. It is an inspectable admission layer that sits in front of models an agent already runs. Rathor.ai is an admission layer that sits in front of models, not itself a model.
+- Positioning (as posted on X on Dec 2, 2026): Ra-Thor / Rathor.ai is source-available research software from Autonomicity Games Inc. It is an inspectable admission layer that sits in front of models an agent already runs, not itself a model.
 - Not certified.
 - RATHOR.AI™ governance and audit monorepo (Rathorai), public and source-available under AG-SML v1.2: https://github.com/Eternally-Thriving-Grandmasterism/Rathorai
 
