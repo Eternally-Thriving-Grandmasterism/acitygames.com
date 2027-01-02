@@ -1,6 +1,6 @@
 # Autonomicity Games Inc.
 
-> Practice the choice while it is still a choice. This studio is for global diplomacy and a realistic abundance. Autonomicity Games Inc. was founded in Canada on March 17, 2016, and is stewarded by its founder, Sherif (AlphaProMega) Botros. The name has been a play on AGI since 2016. Since 2003 he has followed TOLC (True Original Lord Creator), his north star. acitygames.com is the company site. powrush.com is the game site. rathor.ai is the AI system site. Powrush-MMO is a universe of many worlds and peoples, in development. Online play is planned, with no date. The company site is https://acitygames.com.
+> Practice the choice while it is still a choice. This studio is for global diplomacy and a realistic abundance. Autonomicity Games Inc. was founded in Canada on March 17, 2016, and is stewarded by its founder, Sherif (AlphaProMega) Botros. The A·G·I spelling is wordplay, not a claim of artificial general intelligence. Since 2003 he has followed TOLC (True Original Lord Creator), his north star. acitygames.com is the company site. powrush.com is the game site. rathor.ai is the AI system site. Powrush-MMO is a universe of many worlds and peoples, in development. Online play is planned, with no date. The company site is https://acitygames.com.
 
 ## Pages
 
@@ -17,7 +17,7 @@
 
 - The studio exists to practice global diplomacy and a realistic abundance. The north star is TOLC (True Original Lord Creator).
 - Sherif (AlphaProMega) Botros is the founder and current steward of Autonomicity Games Inc. Since 2003 he has followed that star on his own.
-- Autonomicity Games Inc. was founded in Canada on March 17, 2016. The name has been a play on AGI since 2016. AGi is our play on two meanings: Autonomicity Games Inc., and Artificial Godly Intelligence, the ideal we build toward. It describes our aim, not what our products can do today.
+- Autonomicity Games Inc. was founded in Canada on March 17, 2016. The A·G·I spelling is wordplay, not a claim of artificial general intelligence. AGi is our play on two meanings: Autonomicity Games Inc., and Artificial Godly Intelligence, the ideal we build toward. It describes our aim, not what our products can do today. AGi (lowercase i) stands for Artificial Godly intelligence, the name of the earlier research lineage (QSA-AGi, NEXi-AGi). It is not a claim of AGI (artificial general intelligence).
 - acitygames.com is the company site. powrush.com is the game site. rathor.ai is the AI system site.
 - That work led to the Powrush universe, in development since 2016. Building Powrush led to Rathor.ai, the AI system behind rathor.ai. Rathor.ai now helps build Powrush-MMO. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif (AlphaProMega) Botros. AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. RATHOR.AI™ is a trademark of Autonomicity Games Inc.
 - Since November 18, 2025, Sherif (AlphaProMega) Botros has run the company solo and fully AI-assisted.
@@ -62,6 +62,7 @@ The site shows concept art and trailer art only. The paintings are the Powrush u
 - rathor.ai is the AI system site, separate on purpose, and the public face of Rathor.ai: https://rathor.ai
 - Building the Powrush universe led to Rathor.ai, and Rathor.ai now helps build Powrush-MMO. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif (AlphaProMega) Botros. AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. RATHOR.AI™ is a trademark of Autonomicity Games Inc.
 - Rathor.ai is built to get effective and efficient work out of AI models. It runs under hard-coded ethics, catches errors instead of hiding them, and generates new ideas by recycling ideas. A human overrides every output.
+- Positioning (as posted on X on Dec 2, 2026): Ra-Thor / Rathor.ai is source-available research software from Autonomicity Games Inc. It is an inspectable admission layer that sits in front of models an agent already runs, not itself a model.
 - Not certified.
 - RATHOR.AI™ governance and audit monorepo (Rathorai), public and source-available under AG-SML v1.2: https://github.com/Eternally-Thriving-Grandmasterism/Rathorai
 
